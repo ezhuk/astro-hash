@@ -8,7 +8,7 @@ repos:
       - id: trailing-whitespace
         args: [--markdown-linebreak-ext=md]
   - repo: https://github.com/biomejs/pre-commit
-    rev: 216d8fa970928fb8a778ca681142e9927f99a77d # frozen: v2.6.8
+    rev: 99de4085d81af3a663961cefebca004b631fcb10 # frozen: v2.6.12
     hooks:
       - id: biome-check
   - repo: https://github.com/python-jsonschema/check-jsonschema
